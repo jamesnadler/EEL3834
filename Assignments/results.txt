@@ -1,0 +1,10 @@
+Electrical Test Report
+R101 | Resistor | Nominal: 100.00 | Measured: 104.00 | Error: 4.00% | PASS
+PSU_A | Voltage | Nominal: 12.00 | Measured: 12.36 | Error: 3.00% | FAIL
+R202 | Resistor | Nominal: 220.00 | Measured: 200.00 | Error: 9.09% | FAIL
+PSU_B | Voltage | Nominal: 5.00 | Measured: 4.95 | Error: 1.00% | PASS
+
+Total tests: 4
+Passed: 2
+Failed: 2
+Worst test: R202
